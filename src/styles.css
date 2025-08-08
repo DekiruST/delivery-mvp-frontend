@@ -1,0 +1,9 @@
+@import 'leaflet/dist/leaflet.css';
+@import 'primeicons/primeicons.css';
+
+html, body, app-root { height: 100%; }
+body { margin: 0; font-family: system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, 'Helvetica Neue', Arial, 'Noto Sans', 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol'; }
+.field { margin: .5rem 0; display: flex; flex-direction: column; gap: .25rem; }
+.mt-3 { margin-top: 1rem; }
+.p-3 { padding: 1rem; }
+.w-11 { width: 95%; } .md\:w-5 { width: 40rem; max-width: 100%; }
